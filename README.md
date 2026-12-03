@@ -35,4 +35,32 @@ The CSV files are in the `data` folder.
 
 ## Sample Queries
 
-**Bas
+**Basic queries (SELECT and WHERE)**
+![Basic queries](screenshots/q1_start.png)
+
+**Customer name, product name and quantity (3-table JOIN)**
+![Query 20](screenshots/q20_join.png)
+
+**Price category using CASE**
+![Query 22](screenshots/q22_case.png)
+
+**Products above average price (Subquery)**
+![Query 24](screenshots/q24_subquery.png)
+
+**Top selling product**
+![Query 31](screenshots/q31_top_product.png)
+
+## Tools
+
+- MySQL
+- MySQL Workbench
+
+## How to Run
+
+1. Create a database named `ecommerce`.
+2. Import the CSV files from the `data` folder.
+3. Open `E_commerce_sales.sql` and run the queries.
+
+## Next Step
+
+I plan to build a Power BI dashboard using this data.
